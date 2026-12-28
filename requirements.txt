@@ -1,7 +1,0 @@
-pandas>=2.0
-numpy>=1.24
-requests>=2.31
-statsmodels>=0.14
-scipy>=1.11
-matplotlib>=3.7
-web3>=6.0
